@@ -1,9 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom"><title>Proceptive Insights</title><link href="https://tuckersylvia.com/" rel="alternate"></link><link href="https://tuckersylvia.com/feeds/all.atom.xml" rel="self"></link><id>https://tuckersylvia.com/</id><updated>2019-10-05T08:46:00-04:00</updated><entry><title>3D Printed Bathymetric Charts for the Visually Impaired</title><link href="https://tuckersylvia.com/2019/10/05/3d-printed-bathymetric-charts-for-the-visually-impaired/" rel="alternate"></link><published>2019-10-05T08:46:00-04:00</published><updated>2019-10-05T08:46:00-04:00</updated><author><name>Tucker Sylvia</name></author><id>tag:tuckersylvia.com,2019-10-05:/2019/10/05/3d-printed-bathymetric-charts-for-the-visually-impaired/</id><summary type="html">&lt;h3&gt;Harnessing open source software and 3D printing technologies to create adaptive solutions for impaired and disabled communities.&lt;/h3&gt;
-&lt;p&gt;{% include image.html name="matt-map.png" caption="Example of a 3D printed bathymetric chart of lower East Passage of Narragansett Bay" alt="3D Bathymetry" width="85%" %}&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;Image unavailable: Example of a 3D printed bathymetric chart of lower East Passage of Narragansett Bay&lt;/em&gt;&lt;/p&gt;
 &lt;hr&gt;
-&lt;h2&gt;A 3D picture is worth way more …&lt;/h2&gt;</summary><content type="html">&lt;h3&gt;Harnessing open source software and 3D printing technologies to create adaptive solutions for impaired and disabled communities.&lt;/h3&gt;
-&lt;p&gt;{% include image.html name="matt-map.png" caption="Example of a 3D printed bathymetric chart of lower East Passage of Narragansett Bay" alt="3D Bathymetry" width="85%" %}&lt;/p&gt;
+&lt;h2&gt;A 3D picture is worth way more than a thousand words&lt;/h2&gt;
+&lt;p&gt;First post in a long while …&lt;/p&gt;</summary><content type="html">&lt;h3&gt;Harnessing open source software and 3D printing technologies to create adaptive solutions for impaired and disabled communities.&lt;/h3&gt;
+&lt;p&gt;&lt;em&gt;Image unavailable: Example of a 3D printed bathymetric chart of lower East Passage of Narragansett Bay&lt;/em&gt;&lt;/p&gt;
 &lt;hr&gt;
 &lt;h2&gt;A 3D picture is worth way more than a thousand words&lt;/h2&gt;
 &lt;p&gt;First post in a long while, but it only took a few minutes to remember the necessary commands needed to get the site up to date and create content. There's something to be said for that kind of simplicity and I should document more about how this site works in future posts. Anyway...&lt;/p&gt;
@@ -37,17 +38,37 @@
 &lt;p&gt;I attempted to use a plugin called &lt;a href="https://demto3d.com/en/"&gt;DEMto3D&lt;/a&gt; but was unable to get it to work properly. Next came &lt;a href="http://blog.touchterrain.org/"&gt;TouchTerrain&lt;/a&gt; from the  &lt;a href="https://franek.public.iastate.edu/gfl/gfl.html"&gt;GeoFabLab&lt;/a&gt; at Iowa State, &lt;a href="https://www.sciencedirect.com/science/article/pii/S0098300416304824?via%3Dihub"&gt;here is the paper they wrote about it&lt;/a&gt;. I had used the TouchTerrain &lt;a href="https://touchterrain.geol.iastate.edu"&gt;web interface&lt;/a&gt; in the past to print a model of &lt;a href="https://en.wikipedia.org/wiki/Mount_Katahdin"&gt;Mt. Katahdin&lt;/a&gt; but was unable to get it to work for negative topography because of the USGS DEM they use. As of the 2.0 release the developers also provide a standalone python version that you can get from &lt;a href="https://github.com/ChHarding/TouchTerrain_for_CAGEO"&gt;their GitHub page&lt;/a&gt; to run on your own data. This works perfectly and yields a binary (or ASCII) STL that you can then feed to your slicer of choice.&lt;/p&gt;
 &lt;h3&gt;Print!&lt;/h3&gt;
 &lt;p&gt;The results were impressive and I can't wait to create more of these!&lt;/p&gt;
-&lt;p&gt;{% include image.html name="firstLayer.jpg" caption="First layer of test print, looking promising." alt="First layer printing." width="85%" %}&lt;/p&gt;
-&lt;p&gt;{% include image.html name="baseLayers.jpg" caption="All base layers nearly completed, good quality so far." alt="Base layers done printing." width="85%" %}&lt;/p&gt;
-&lt;p&gt;{% include image.html name="midProgress.jpg" caption="About half-way through the print, which was mostly infill so far, only a few deep regions filled in." alt="Mid-way print progress." width="85%" %}&lt;/p&gt;
-&lt;p&gt;{% include image.html name="finalProduct.jpg" caption="The final product, a 3x vertically exaggerated model of the lower east passsage of Narragansett Bay." alt="Final product." width="85%" %}&lt;/p&gt;
+&lt;figure&gt;
+&lt;img src="https://tuckersylvia.com/assets/posts/2019-10-05-3d-printed-bathymetric-charts-for-the-visually-impaired/firstLayer.jpg" alt="First layer printing." style="width: 85%; height: auto;" loading="lazy"&gt;
+&lt;figcaption&gt;First layer of test print, looking promising.&lt;/figcaption&gt;
+&lt;/figure&gt;
+
+&lt;figure&gt;
+&lt;img src="https://tuckersylvia.com/assets/posts/2019-10-05-3d-printed-bathymetric-charts-for-the-visually-impaired/baseLayers.jpg" alt="Base layers done printing." style="width: 85%; height: auto;" loading="lazy"&gt;
+&lt;figcaption&gt;All base layers nearly completed, good quality so far.&lt;/figcaption&gt;
+&lt;/figure&gt;
+
+&lt;figure&gt;
+&lt;img src="https://tuckersylvia.com/assets/posts/2019-10-05-3d-printed-bathymetric-charts-for-the-visually-impaired/midProgress.jpg" alt="Mid-way print progress." style="width: 85%; height: auto;" loading="lazy"&gt;
+&lt;figcaption&gt;About half-way through the print, which was mostly infill so far, only a few deep regions filled in.&lt;/figcaption&gt;
+&lt;/figure&gt;
+
+&lt;p&gt;&lt;em&gt;Image unavailable: The final product, a 3x vertically exaggerated model of the lower east passsage of Narragansett Bay.&lt;/em&gt;&lt;/p&gt;
 &lt;hr&gt;
 &lt;p&gt;Hopefully this post gave some information to those out there looking for ways to 3D print representations of digital elevation models for whatever purpose. For me, these types of models represent valuable teaching aids and provide a fantastic mechanism for assisting visually impaired people with understanding the world around them.&lt;/p&gt;</content><category term="misc"></category><category term="science"></category><category term="python"></category><category term="programming"></category><category term="image processing"></category><category term="3dprinting"></category></entry><entry><title>I Wrote a Blob Tracker</title><link href="https://tuckersylvia.com/2018/04/16/i-wrote-a-blob-tracker/" rel="alternate"></link><published>2018-04-16T15:44:00-04:00</published><updated>2018-04-16T15:44:00-04:00</updated><author><name>Tucker Sylvia</name></author><id>tag:tuckersylvia.com,2018-04-16:/2018/04/16/i-wrote-a-blob-tracker/</id><summary type="html">&lt;h3&gt;Open source software helps students and researchers solve unique problems and construct purpose-built solutions.&lt;/h3&gt;
-&lt;p&gt;{% include image.html name="programming.png" caption="Lenna is a staple test image within the computational image processing community." alt="Lenna" width="85%" %}&lt;/p&gt;
+&lt;figure&gt;
+&lt;img src="https://tuckersylvia.com/assets/posts/2018-04-16-i-wrote-a-blob-tracker/programming.png" alt="Lenna" style="width: 85%; height: auto;" loading="lazy"&gt;
+&lt;figcaption&gt;Lenna is a staple test image within the computational image processing community.&lt;/figcaption&gt;
+&lt;/figure&gt;
+
 &lt;hr&gt;
 &lt;h2&gt;A picture is worth at least thousand words&lt;/h2&gt;
-&lt;p&gt;Throughout the course of my …&lt;/p&gt;</summary><content type="html">&lt;h3&gt;Open source software helps students and researchers solve unique problems and construct purpose-built solutions.&lt;/h3&gt;
-&lt;p&gt;{% include image.html name="programming.png" caption="Lenna is a staple test image within the computational image processing community." alt="Lenna" width="85%" %}&lt;/p&gt;
+&lt;p&gt;Throughout the course of my masters research in subduction zone geodynamics at URI-GSO I was faced …&lt;/p&gt;</summary><content type="html">&lt;h3&gt;Open source software helps students and researchers solve unique problems and construct purpose-built solutions.&lt;/h3&gt;
+&lt;figure&gt;
+&lt;img src="https://tuckersylvia.com/assets/posts/2018-04-16-i-wrote-a-blob-tracker/programming.png" alt="Lenna" style="width: 85%; height: auto;" loading="lazy"&gt;
+&lt;figcaption&gt;Lenna is a staple test image within the computational image processing community.&lt;/figcaption&gt;
+&lt;/figure&gt;
+
 &lt;hr&gt;
 &lt;h2&gt;A picture is worth at least thousand words&lt;/h2&gt;
 &lt;p&gt;Throughout the course of my masters research in subduction zone geodynamics at URI-GSO I was faced with challenges that all stemmed from one seemingly unrelated field of study: digital image processing. It turns out that many scientists and seemingly disparate fields rely on the same basic image processing principals to do their work. Photography is perhaps the original form of remote sensing. Modern satellite-based systems, aerial land surveys, time-lapse imagery of fluid dynamic experiments all utilize what boil down to bascially the same methods.&lt;/p&gt;
@@ -72,10 +93,14 @@
   &lt;span class="o"&gt;-&lt;/span&gt; &lt;span class="n"&gt;EXP_DIR&lt;/span&gt;&lt;span class="o"&gt;-&lt;/span&gt;&lt;span class="n"&gt;HSV&lt;/span&gt;&lt;span class="o"&gt;-&lt;/span&gt;&lt;span class="n"&gt;hist&lt;/span&gt;&lt;span class="o"&gt;.&lt;/span&gt;&lt;span class="n"&gt;png&lt;/span&gt; &lt;span class="c1"&gt;# HSV channel histograms for tuning mask values&lt;/span&gt;
 &lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;
 
-&lt;p&gt;{% include image.html name="original.jpg" caption="Original experimental image before any processing." alt="Original, unprocessed image." width="85%" %}&lt;/p&gt;
+&lt;figure&gt;
+&lt;img src="https://tuckersylvia.com/assets/posts/2018-04-16-i-wrote-a-blob-tracker/original.jpg" alt="Original, unprocessed image." style="width: 85%; height: auto;" loading="lazy"&gt;
+&lt;figcaption&gt;Original experimental image before any processing.&lt;/figcaption&gt;
+&lt;/figure&gt;
+
 &lt;hr&gt;
 &lt;ul&gt;
-&lt;li&gt;Step #1 - Remove lens distortion. This functionality is implemented in {% include assetLink.html name="batchLensCorrector.py" %} and {% include assetLink.html name="myUndistort.py" %}. These scripts to remove intrinsic lens distortion from camera images using the Lensfun database and EXIF data in batch. Borrowed and modified from &lt;a href="https://github.com/wildintellect/lenscorrection"&gt;Python Lens Correction&lt;/a&gt;. Distortion scripts depend on:&lt;/li&gt;
+&lt;li&gt;Step #1 - Remove lens distortion. This functionality is implemented in &lt;a href="https://tuckersylvia.com/assets/posts/2018-04-16-i-wrote-a-blob-tracker/batchLensCorrector.py"&gt;batchLensCorrector.py&lt;/a&gt; and &lt;a href="https://tuckersylvia.com/assets/posts/2018-04-16-i-wrote-a-blob-tracker/myUndistort.py"&gt;myUndistort.py&lt;/a&gt;. These scripts to remove intrinsic lens distortion from camera images using the Lensfun database and EXIF data in batch. Borrowed and modified from &lt;a href="https://github.com/wildintellect/lenscorrection"&gt;Python Lens Correction&lt;/a&gt;. Distortion scripts depend on:&lt;/li&gt;
 &lt;li&gt;lensfunpy&lt;/li&gt;
 &lt;li&gt;cv2 (I used 3.1.0 and can't confirm these will work with any other version)&lt;/li&gt;
 &lt;li&gt;os&lt;/li&gt;
@@ -83,9 +108,13 @@
 &lt;li&gt;exiftool&lt;/li&gt;
 &lt;li&gt;timeit&lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt;{% include image.html name="undistorted.jpg" caption="Image with lens distortion removed." alt="Undistorted image." width="85%" %}&lt;/p&gt;
+&lt;figure&gt;
+&lt;img src="https://tuckersylvia.com/assets/posts/2018-04-16-i-wrote-a-blob-tracker/undistorted.jpg" alt="Undistorted image." style="width: 85%; height: auto;" loading="lazy"&gt;
+&lt;figcaption&gt;Image with lens distortion removed.&lt;/figcaption&gt;
+&lt;/figure&gt;
+
 &lt;ul&gt;
-&lt;li&gt;Step #2 - Crop original frame to a sensible ROI (region of interest) using {% include assetLink.html name="clickAndCrop.py" %} and {% include assetLink.html name="batchCrop.py" %}. These depend on:&lt;/li&gt;
+&lt;li&gt;Step #2 - Crop original frame to a sensible ROI (region of interest) using &lt;a href="https://tuckersylvia.com/assets/posts/2018-04-16-i-wrote-a-blob-tracker/clickAndCrop.py"&gt;clickAndCrop.py&lt;/a&gt; and &lt;a href="https://tuckersylvia.com/assets/posts/2018-04-16-i-wrote-a-blob-tracker/batchCrop.py"&gt;batchCrop.py&lt;/a&gt;. These depend on:&lt;/li&gt;
 &lt;li&gt;argparse&lt;/li&gt;
 &lt;li&gt;cv2&lt;/li&gt;
 &lt;li&gt;json&lt;/li&gt;
@@ -93,9 +122,13 @@
 &lt;li&gt;time&lt;/li&gt;
 &lt;li&gt;multiprocessing&lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt;{% include image.html name="cropped.jpg" caption="Undistorted image cropped down to ROI." alt="Cropped image." width="85%" %}&lt;/p&gt;
+&lt;figure&gt;
+&lt;img src="https://tuckersylvia.com/assets/posts/2018-04-16-i-wrote-a-blob-tracker/cropped.jpg" alt="Cropped image." style="width: 85%; height: auto;" loading="lazy"&gt;
+&lt;figcaption&gt;Undistorted image cropped down to ROI.&lt;/figcaption&gt;
+&lt;/figure&gt;
+
 &lt;ul&gt;
-&lt;li&gt;Step #3 - Convert color spaces and threshold for quick and dirty segmentation of our blobs. {% include assetLink.html name="hsvHist.py" %} returns histograms of the hue, saturation, and value channels. From these we can isolate peaks or reasonable values for our mask. The thresholds on each channel (along with blur and disk-shaped morphological opening) are then tweaked and set with {% include assetLink.html name="hsvThreshInteract.py" %} which allows the user to interact with a simple slider-based GUI to produce an optimal mask for the given experiment, save the parameters, and pass them to {% include assetLink.html name="batchThreshold.py" %}. These thresholding scripts depend on:&lt;/li&gt;
+&lt;li&gt;Step #3 - Convert color spaces and threshold for quick and dirty segmentation of our blobs. &lt;a href="https://tuckersylvia.com/assets/posts/2018-04-16-i-wrote-a-blob-tracker/hsvHist.py"&gt;hsvHist.py&lt;/a&gt; returns histograms of the hue, saturation, and value channels. From these we can isolate peaks or reasonable values for our mask. The thresholds on each channel (along with blur and disk-shaped morphological opening) are then tweaked and set with &lt;a href="https://tuckersylvia.com/assets/posts/2018-04-16-i-wrote-a-blob-tracker/hsvThreshInteract.py"&gt;hsvThreshInteract.py&lt;/a&gt; which allows the user to interact with a simple slider-based GUI to produce an optimal mask for the given experiment, save the parameters, and pass them to &lt;a href="https://tuckersylvia.com/assets/posts/2018-04-16-i-wrote-a-blob-tracker/batchThreshold.py"&gt;batchThreshold.py&lt;/a&gt;. These thresholding scripts depend on:&lt;/li&gt;
 &lt;li&gt;cv2&lt;/li&gt;
 &lt;li&gt;numpy&lt;/li&gt;
 &lt;li&gt;matplotlib&lt;/li&gt;
@@ -106,10 +139,18 @@
 &lt;li&gt;time&lt;/li&gt;
 &lt;li&gt;multiprocessing&lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt;{% include image.html name="hsvHist.png" caption="3-channel HSV histograms." alt="HSV histograms." width="85%" %}&lt;/p&gt;
-&lt;p&gt;{% include image.html name="masked.jpg" caption="Image with mask applied." alt="Masked image." width="85%" %}&lt;/p&gt;
+&lt;figure&gt;
+&lt;img src="https://tuckersylvia.com/assets/posts/2018-04-16-i-wrote-a-blob-tracker/hsvHist.png" alt="HSV histograms." style="width: 85%; height: auto;" loading="lazy"&gt;
+&lt;figcaption&gt;3-channel HSV histograms.&lt;/figcaption&gt;
+&lt;/figure&gt;
+
+&lt;figure&gt;
+&lt;img src="https://tuckersylvia.com/assets/posts/2018-04-16-i-wrote-a-blob-tracker/masked.jpg" alt="Masked image." style="width: 85%; height: auto;" loading="lazy"&gt;
+&lt;figcaption&gt;Image with mask applied.&lt;/figcaption&gt;
+&lt;/figure&gt;
+
 &lt;ul&gt;
-&lt;li&gt;Finally, the masked images of the blobs are passed to {% include assetLink.html name="maskTrack.py" %} which utilizes &lt;a href="https://soft-matter.github.io/trackpy/v0.3.2/#"&gt;TrackPy&lt;/a&gt; (which has its own suite of dependencies including PyFFTW and Numba) to match and track blobs through subsequent frames and create blob trajectories that are my ultimate goal. This one depends on:&lt;/li&gt;
+&lt;li&gt;Finally, the masked images of the blobs are passed to &lt;a href="https://tuckersylvia.com/assets/posts/2018-04-16-i-wrote-a-blob-tracker/maskTrack.py"&gt;maskTrack.py&lt;/a&gt; which utilizes &lt;a href="https://soft-matter.github.io/trackpy/v0.3.2/#"&gt;TrackPy&lt;/a&gt; (which has its own suite of dependencies including PyFFTW and Numba) to match and track blobs through subsequent frames and create blob trajectories that are my ultimate goal. This one depends on:&lt;/li&gt;
 &lt;li&gt;os&lt;/li&gt;
 &lt;li&gt;time&lt;/li&gt;
 &lt;li&gt;argparse&lt;/li&gt;
@@ -119,17 +160,34 @@
 &lt;li&gt;trackpy&lt;/li&gt;
 &lt;li&gt;pims&lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt;{% include image.html name="tracks.png" caption="All tracked particle trajectories (left panel) and filtered / sufficiently long trajectories (right panel)." alt="Particle trajectories." width="85%" %}&lt;/p&gt;
+&lt;figure&gt;
+&lt;img src="https://tuckersylvia.com/assets/posts/2018-04-16-i-wrote-a-blob-tracker/tracks.png" alt="Particle trajectories." style="width: 85%; height: auto;" loading="lazy"&gt;
+&lt;figcaption&gt;All tracked particle trajectories (left panel) and filtered / sufficiently long trajectories (right panel).&lt;/figcaption&gt;
+&lt;/figure&gt;
+
 &lt;ul&gt;
-&lt;li&gt;The script {% include assetLink.html name="processingDriver.py" %} glues it all together and creates a single interface to call each of the above in the correct order, allowing for a full experiment to be processed in a few short minutes. It depends on:&lt;/li&gt;
+&lt;li&gt;The script &lt;a href="https://tuckersylvia.com/assets/posts/2018-04-16-i-wrote-a-blob-tracker/processingDriver.py"&gt;processingDriver.py&lt;/a&gt; glues it all together and creates a single interface to call each of the above in the correct order, allowing for a full experiment to be processed in a few short minutes. It depends on:&lt;/li&gt;
 &lt;li&gt;os&lt;/li&gt;
 &lt;li&gt;subprocess&lt;/li&gt;
 &lt;/ul&gt;
 &lt;hr&gt;
 &lt;p&gt;Each of these scripts took me a good while to develop and rely heavily on reading blog posts by Adrian Rosebrock at &lt;a href="https://www.pyimagesearch.com/"&gt;PyImageSearch&lt;/a&gt; and Satya Mallic at &lt;a href="https://www.learnopencv.com/"&gt;LearnOpenCV&lt;/a&gt; as well as the &lt;a href="https://docs.opencv.org/3.1.0/index.html"&gt;OpenCV docs, examples, and tutorials&lt;/a&gt;, plus countless other individual sites and posts.&lt;/p&gt;
 &lt;p&gt;I hope you find these scripts useful to adapt for your own use, or as a learning resource in your own R&amp;amp;D process. I will probably try to write a detailed breakdown of each one in future posts, but for now thought just getting this out here would be a good start. Also, I fully intend to post to GitHub and make available that way with more complete documentation to accompany these posts, but again what's here is better than nothing!&lt;/p&gt;</content><category term="misc"></category><category term="science"></category><category term="python"></category><category term="programming"></category><category term="opencv"></category><category term="image processing"></category></entry><entry><title>Satellite Science FTW</title><link href="https://tuckersylvia.com/2018/01/30/satellite-science-ftw/" rel="alternate"></link><published>2018-01-30T15:28:00-05:00</published><updated>2018-01-30T15:28:00-05:00</updated><author><name>Tucker Sylvia</name></author><id>tag:tuckersylvia.com,2018-01-30:/2018/01/30/satellite-science-ftw/</id><summary type="html">&lt;h3&gt;In the modern technological era dominated by big-data and the surveilance state, scientific measurements are still surprisingly sparse in space and time.&lt;/h3&gt;
-&lt;p&gt;{% include image.html name="imageyukonde.jpg" caption="Remote sensing and satellite observations are changing the landscape of modern science for the better." alt="Sentinel-2 image of Yukon River …&lt;/p&gt;</summary><content type="html">&lt;h3&gt;In the modern technological era dominated by big-data and the surveilance state, scientific measurements are still surprisingly sparse in space and time.&lt;/h3&gt;
-&lt;p&gt;{% include image.html name="imageyukonde.jpg" caption="Remote sensing and satellite observations are changing the landscape of modern science for the better." alt="Sentinel-2 image of Yukon River Delta" width="100%" %}&lt;/p&gt;
+&lt;figure&gt;
+&lt;img src="https://tuckersylvia.com/assets/posts/2018-01-30-satellite-science-ftw/imageyukonde.jpg" alt="Sentinel-2 image of Yukon River Delta" style="width: 100%; height: auto;" loading="lazy"&gt;
+&lt;figcaption&gt;Remote sensing and satellite observations are changing the landscape of modern science for the better.&lt;/figcaption&gt;
+&lt;/figure&gt;
+
+&lt;hr&gt;
+&lt;h3&gt;Sources: &lt;a href="https://phys.org/news/2018-01-image-yukon-delta.html"&gt;Phys.org (where I saw it)&lt;/a&gt; and the &lt;a href="http://www.esa.int/spaceinimages/Images/2018/01/Yukon_Delta"&gt;Original&lt;/a&gt;&lt;/h3&gt;
+&lt;hr&gt;
+&lt;h2&gt;Nice View!&lt;/h2&gt;
+&lt;p&gt;The …&lt;/p&gt;</summary><content type="html">&lt;h3&gt;In the modern technological era dominated by big-data and the surveilance state, scientific measurements are still surprisingly sparse in space and time.&lt;/h3&gt;
+&lt;figure&gt;
+&lt;img src="https://tuckersylvia.com/assets/posts/2018-01-30-satellite-science-ftw/imageyukonde.jpg" alt="Sentinel-2 image of Yukon River Delta" style="width: 100%; height: auto;" loading="lazy"&gt;
+&lt;figcaption&gt;Remote sensing and satellite observations are changing the landscape of modern science for the better.&lt;/figcaption&gt;
+&lt;/figure&gt;
+
 &lt;hr&gt;
 &lt;h3&gt;Sources: &lt;a href="https://phys.org/news/2018-01-image-yukon-delta.html"&gt;Phys.org (where I saw it)&lt;/a&gt; and the &lt;a href="http://www.esa.int/spaceinimages/Images/2018/01/Yukon_Delta"&gt;Original&lt;/a&gt;&lt;/h3&gt;
 &lt;hr&gt;
@@ -146,11 +204,17 @@
 &lt;p&gt;Observations lay the foundation for improving our understanding of our environment, and it's imperative that we continue to invest in basic research and observational infrastructure. In addition to the above Yukon photo, I have recently read two other articles and listened to a podcast all touching on this topic and inspiring me. One was another satellite story, and &lt;a href="https://sattrackcam.blogspot.com/2017/12/where-to-hide-your-nuclear-missile.html"&gt;a very cool one at that&lt;/a&gt;, using open data to explore the coverage of current operational missile detection satellites. &lt;a href="https://www.nature.com/articles/d41586-017-08967-y"&gt;The other&lt;/a&gt; points out that a pretty small initial investment in an integrated whole-Earth monitoring network could provide substantial scientific and societal benefits. Planet Money did a series of episodes on &lt;a href="https://www.npr.org/sections/money/2017/12/01/567267573/planet-money-goes-to-space"&gt;launching their own cubesat&lt;/a&gt;. The entrirety of our present knowledge of natural laws and modern technological advancement is rooted in the findings of generations of inquisitive minds who actively observed the world around them. Now is the time to give back to ourselves and the international scientific community by rejuvenating public interest in funding basic research infrastructure and highlighting the services and concrete outcomes we all benefit from.&lt;/p&gt;
 &lt;p&gt;&lt;em&gt;EDIT 1/31/18 - Satellites are becoming an oddly common theme, &lt;a href="https://skyriddles.wordpress.com/2018/01/21/nasas-long-dead-image-satellite-is-alive/"&gt;here is another interesting post&lt;/a&gt; I just read about a guy who looks for satellites, and just found a &lt;a href="https://www.nasa.gov/feature/goddard/2018/nasa-image-confirmed"&gt;lost NASA probe called IMAGE&lt;/a&gt;. Pretty Neat.&lt;/em&gt;&lt;/p&gt;</content><category term="misc"></category><category term="science"></category><category term="writing"></category><category term="random"></category><category term="geology"></category><category term="oceanography"></category><category term="satellites"></category><category term="remote sensing"></category></entry><entry><title>Beagleprint Part 2</title><link href="https://tuckersylvia.com/2018/01/17/beagleprint-part-2/" rel="alternate"></link><published>2018-01-17T14:50:00-05:00</published><updated>2018-01-17T14:50:00-05:00</updated><author><name>Tucker Sylvia</name></author><id>tag:tuckersylvia.com,2018-01-17:/2018/01/17/beagleprint-part-2/</id><summary type="html">&lt;h3&gt;Because one must have network control...&lt;/h3&gt;
 &lt;p&gt;Nearly a year later, here is the second post in the 3d printer - Beaglebone - Octoprint saga.&lt;/p&gt;
-&lt;p&gt;I hope to cover the software details here because most of the relevant hardware info is covered in &lt;a href="{% post_url 2017-02-22-beagleprint-part-1 %}"&gt;Part1&lt;/a&gt;.&lt;/p&gt;
-&lt;p&gt;{% include image.html name="beagle-box.JPG" caption="Beaglebone (in …&lt;/p&gt;</summary><content type="html">&lt;h3&gt;Because one must have network control...&lt;/h3&gt;
+&lt;p&gt;I hope to cover the software details here because most of the relevant hardware info is covered in &lt;a href="https://tuckersylvia.com/2017/02/22/beagleprint-part-1/"&gt;Part1&lt;/a&gt;.&lt;/p&gt;
+&lt;figure&gt;
+&lt;img src="https://tuckersylvia.com/assets/posts/2018-01-17-beagleprint-part-2/beagle-box.JPG" alt="Beaglebone and printer control box" style="width: 85%; height: auto;" loading="lazy"&gt;
+&lt;figcaption&gt;Beaglebone (in the altoids tin) with my switchable 4-port …&lt;/figcaption&gt;&lt;/figure&gt;</summary><content type="html">&lt;h3&gt;Because one must have network control...&lt;/h3&gt;
 &lt;p&gt;Nearly a year later, here is the second post in the 3d printer - Beaglebone - Octoprint saga.&lt;/p&gt;
-&lt;p&gt;I hope to cover the software details here because most of the relevant hardware info is covered in &lt;a href="{% post_url 2017-02-22-beagleprint-part-1 %}"&gt;Part1&lt;/a&gt;.&lt;/p&gt;
-&lt;p&gt;{% include image.html name="beagle-box.JPG" caption="Beaglebone (in the altoids tin) with my switchable 4-port USB hub, serial cable, and the printer control box." alt="Beaglebone and printer control box" width="85%" %}&lt;/p&gt;
+&lt;p&gt;I hope to cover the software details here because most of the relevant hardware info is covered in &lt;a href="https://tuckersylvia.com/2017/02/22/beagleprint-part-1/"&gt;Part1&lt;/a&gt;.&lt;/p&gt;
+&lt;figure&gt;
+&lt;img src="https://tuckersylvia.com/assets/posts/2018-01-17-beagleprint-part-2/beagle-box.JPG" alt="Beaglebone and printer control box" style="width: 85%; height: auto;" loading="lazy"&gt;
+&lt;figcaption&gt;Beaglebone (in the altoids tin) with my switchable 4-port USB hub, serial cable, and the printer control box.&lt;/figcaption&gt;
+&lt;/figure&gt;
+
 &lt;h3&gt;Non Printer Hardware&lt;/h3&gt;
 &lt;p&gt;The Duplicator i3 runs a Melzi board with a Repetier based firmware. Octoprint picks it up no problem over USB/TTY with a reasonably modern kernel.&lt;/p&gt;
 &lt;p&gt;I have had issues with USB connectivity though, and have tried different cables, long and short, and have had the best luck with one that has extra shielding. It sould be an issue with my cheap 4-port USB hub, but I'm not sure. If you suffer random serial dissconnects mid-print it's likely a cable issue. The worst part about this is that the printer hangs after the last move / command received and does not cool down which can be a dangerous situation. I wish there was functionality within Octoprint to automagically try to reconnect to the printer and kill the hotend and bed after a catastrophic communication issue but am not sure this exists yet.&lt;/p&gt;
@@ -176,7 +240,11 @@ $&lt;span class="w"&gt; &lt;/span&gt;apt&lt;span class="w"&gt; &lt;/span&gt;upgr
 &lt;p&gt;Once you get a reasonable server up the Octoprint setup is easy. I followed &lt;a href="https://github.com/foosel/OctoPrint/wiki/Setup-on-a-Raspberry-Pi-running-Raspbian"&gt;this&lt;/a&gt; guide with minimal modifications.&lt;/p&gt;
 &lt;h4&gt;Webcam&lt;/h4&gt;
 &lt;p&gt;Same as &lt;a href="https://github.com/foosel/OctoPrint/wiki/Setup-on-a-Raspberry-Pi-running-Raspbian#webcam"&gt;here&lt;/a&gt; following instructions for Jessie.&lt;/p&gt;
-&lt;p&gt;{% include image.html name="webcam.JPG" caption="Close up of the build volume, plate, cooler, and webcam facing towrads us in the negative Y direction." alt="Close up of build plate and webcam" width="85%" %}&lt;/p&gt;
+&lt;figure&gt;
+&lt;img src="https://tuckersylvia.com/assets/posts/2018-01-17-beagleprint-part-2/webcam.JPG" alt="Close up of build plate and webcam" style="width: 85%; height: auto;" loading="lazy"&gt;
+&lt;figcaption&gt;Close up of the build volume, plate, cooler, and webcam facing towrads us in the negative Y direction.&lt;/figcaption&gt;
+&lt;/figure&gt;
+
 &lt;h4&gt;Other plugins&lt;/h4&gt;
 &lt;p&gt;I added some useful plugins, there are a bunch of good ones available. Some I have added are: cost, curaengine, detailed progress, discovery, display progress, eeprom repetier editor, printer stats, filemanager, fullscreen webcam, printer stats, and terminal commands. Lots of great functionality for whatever you want or need.&lt;/p&gt;
 &lt;h4&gt;Success!&lt;/h4&gt;
@@ -274,7 +342,11 @@ The volume of a sphere is defined as:&lt;/p&gt;
 &lt;p&gt;My main issue turned out to be that the acceleration and jerk are tuned way too high in the factory firmware settings in an attempt to show off how fast this machine can print, to the detriment of print quality. The test prints all print well and at decent speed with the supplied profile but I was less successful when trying to print my own designs or things I downloaded from Thingiverse and elsewhere.&lt;/p&gt;
 &lt;p&gt;After you burn through the included "10 m" (more like 10 ft) of filament you will inevitably have some work to do. This is where all that great community documentation comes in. I have found &lt;a href="http://3dprinterwiki.info/wiki/wanhao-duplicator-i3/"&gt;this&lt;/a&gt; to be the best starting point for this printer. You will most certainly want to print up some parts to beef up the rigidity of the frame. I printed the &lt;a href="https://www.thingiverse.com/thing:921948"&gt;Z braces&lt;/a&gt; in green ABS and black PLA.  &lt;/p&gt;
 &lt;h4&gt;Tools&lt;/h4&gt;
-&lt;p&gt;{% include image.html name="toolbox.JPG" caption="Cheap organizer from Harbor Freight with all my 3d printing tools and spare parts" alt="3d printing toolbox"  width="100%" %}&lt;/p&gt;
+&lt;figure&gt;
+&lt;img src="https://tuckersylvia.com/assets/posts/2017-02-22-beagleprint-part-1/toolbox.JPG" alt="3d printing toolbox" style="width: 100%; height: auto;" loading="lazy"&gt;
+&lt;figcaption&gt;Cheap organizer from Harbor Freight with all my 3d printing tools and spare parts&lt;/figcaption&gt;
+&lt;/figure&gt;
+
 &lt;p&gt;You will want some extra tools too, namely a small keychain level to check all your guide rods and frame alignment (and the table the printer is on... my table is horribly off kilter and I had to compensate with some cedar shingle wedges on the two front feet), Xacto knife, CA glue, zip ties, acetone, rubbing alcohol, and certainly some metric hex drivers to supplement those included. I have found that the knockoff BuildTak build surface is sticky enough for both PLA and ABS as long as you wipe it with isopropyl first to remove any grease or residue.&lt;/p&gt;
 &lt;h3&gt;Little Issues&lt;/h3&gt;
 &lt;h4&gt;Stock Cooler&lt;/h4&gt;
@@ -286,8 +358,12 @@ The volume of a sphere is defined as:&lt;/p&gt;
 &lt;p&gt;One of the first "mods" I did was reinforcing the Y axis idler pulley. To accomplish this I just removed the screw holding the front pulley after detensioning the Y axis belt from underneath. Next you take off the nylock nut they use as a spacer. I put a washer on each side of the pulley when reinstalling the screw. You want to  thread it in all the way to the frame but leave some space between the head of the screw and the washer, enough to fit a zip tie. Finally you put a zip tie around the screw head and  the front of the frame with enough tension to keep the pully from getting torqued and bent out of alignment. There are some nice designs you can print for this purpose and I probably will do that eventually, but for now this seems to be a good hack. The movement of the Y axis is by far the sloppiest on my printer, I am pretty sure at least one of the linear bearings was toast right out of the box as it makes a rough noise, but it works OK. I have also taken to wipinig the guide rods with 3-in-1 oil every once in a while to help remove dust and improve smoothness.&lt;/p&gt;
 &lt;h4&gt;Spool Holder&lt;/h4&gt;
 &lt;p&gt;Most of the pictures you see online have the spool holder mounted atop the X/Z Gantry. This is not the place to put it. If you have any wobble in the frame it will only be accentuated by putting a kilo of plastic way up there and moving the center of mass so high. Mount the spool holder on the control box and use something to guide it to the extruder smoothly (I obviously used more zip ties). Also print a new spool holder (&lt;a href="http://www.thingiverse.com/thing:1889438"&gt;I used this one&lt;/a&gt;) when you get a chance if the stock one does not fit well, having a smooth rolling action helps make the extruder fight less and makes everything run smoother.&lt;/p&gt;
-&lt;p&gt;{% include image.html name="printer-overview.JPG" caption="My current setup. You can see all the mods discussed above, as well as all the accessories." alt="3d printer overview" width="100%" %}&lt;/p&gt;
+&lt;figure&gt;
+&lt;img src="https://tuckersylvia.com/assets/posts/2017-02-22-beagleprint-part-1/printer-overview.JPG" alt="3d printer overview" style="width: 100%; height: auto;" loading="lazy"&gt;
+&lt;figcaption&gt;My current setup. You can see all the mods discussed above, as well as all the accessories.&lt;/figcaption&gt;
+&lt;/figure&gt;
+
 &lt;h3&gt;It's The End&lt;/h3&gt;
 &lt;p&gt;I am fairly certain that was most of the hardware stuff I had to get out there. There will be some remarks on the placement and setup of the ARM server in the next post but most of that depends on personnal setup and goals. See y'all soon. Maybe?&lt;/p&gt;
-&lt;h2&gt;Stay Tuned for &lt;a href="{% post_url 2018-01-17-beagleprint-part-2 %}"&gt;Part 2: Octoprint Configuration&lt;/a&gt;&lt;/h2&gt;
+&lt;h2&gt;Stay Tuned for &lt;a href="https://tuckersylvia.com/2018/01/17/beagleprint-part-2/"&gt;Part 2: Octoprint Configuration&lt;/a&gt;&lt;/h2&gt;
 &lt;p&gt;&lt;em&gt;these pages are (for now) in a constant state of adjustment while I get used to this platform, so if something seems different or rearranged, it probably is.&lt;/em&gt;&lt;/p&gt;</content><category term="misc"></category><category term="3dprinting"></category><category term="beaglebone"></category><category term="octoprint"></category><category term="hardware"></category><category term="hobby"></category></entry></feed>
