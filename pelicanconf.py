@@ -1,6 +1,6 @@
 AUTHOR = 'Tucker Sylvia'
 SITENAME = 'Proceptive Insights'
-SITEURL = 'https://tuckersylvia.com'
+SITEURL = ''  # The public URL is set in publishconf.py.
 
 PATH = 'content'
 
@@ -12,12 +12,28 @@ DEFAULT_LANG = 'en'
 ARTICLE_URL = '{date:%Y}/{date:%m}/{date:%d}/{slug}/'
 ARTICLE_SAVE_AS = '{date:%Y}/{date:%m}/{date:%d}/{slug}/index.html'
 
-# Tell Pelican to look for extra files in a "extra" folder
-STATIC_PATHS = ['images', 'extra/CNAME']
-
-# Tell Pelican where to drop the CNAME file in the output directory tree
+# Keep old public asset URLs and publish the GitHub Pages support files.
+STATIC_PATHS = ['assets', 'extra']
+ARTICLE_EXCLUDES = ['assets', 'extra', 'pages']
 EXTRA_PATH_METADATA = {
-    'extra/CNAME': {'path': 'CNAME'},
+    f'extra/{name}': {'path': name}
+    for name in ('CNAME', 'favicon.ico', 'robots.txt', 'google5e1f8ff61149fb76.html')
+}
+
+PAGE_URL = '{slug}/'
+PAGE_SAVE_AS = '{slug}/index.html'
+DISPLAY_PAGES_ON_MENU = False
+DISPLAY_CATEGORIES_ON_MENU = False
+MENUITEMS = (
+    ('Home', '/'), ('Blog', '/blog/'), ('Tags', '/blog/tags/'),
+    ('About', '/about/'), ('Contact', '/contact/'), ('CV', '/cv/'),
+)
+THEME = 'themes/bootstrap2-dark'
+THEME_TEMPLATES_OVERRIDES = ['templates']
+TEMPLATE_PAGES = {
+    'blog.html': 'blog/index.html',
+    'blog-posts.html': 'blog/posts/index.html',
+    'blog-tags.html': 'blog/tags/index.html',
 }
 
 # Clean up categorization paths if necessary (Jekyll defaults)
@@ -33,15 +49,7 @@ TRANSLATION_FEED_ATOM = None
 AUTHOR_FEED_ATOM = None
 AUTHOR_FEED_RSS = None
 
-# Blogroll
-LINKS = (('Pelican', 'https://getpelican.com/'),
-         ('Python.org', 'https://www.python.org/'),
-         ('Jinja2', 'https://palletsprojects.com/p/jinja/'),
-         ('You can modify those links in your config file', '#'),)
-
-# Social widget
-SOCIAL = (('You can add links in your config file', '#'),
-          ('Another social link', '#'),)
+SOCIAL = (('GitHub', 'https://github.com/tuckersylvia'),)
 
 DEFAULT_PAGINATION = 10
 

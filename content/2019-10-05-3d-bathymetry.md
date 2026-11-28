@@ -8,7 +8,7 @@ Description: Helping a blind sailor "visualize" depth and currents
 
 ### Harnessing open source software and 3D printing technologies to create adaptive solutions for impaired and disabled communities.
 
-{% include image.html name="matt-map.png" caption="Example of a 3D printed bathymetric chart of lower East Passage of Narragansett Bay" alt="3D Bathymetry" width="85%" %}
+*Image unavailable: Example of a 3D printed bathymetric chart of lower East Passage of Narragansett Bay*
 
 ---
 
@@ -56,13 +56,22 @@ I attempted to use a plugin called [DEMto3D](https://demto3d.com/en/) but was un
 ### Print!
 The results were impressive and I can't wait to create more of these!
 
-{% include image.html name="firstLayer.jpg" caption="First layer of test print, looking promising." alt="First layer printing." width="85%" %}
+<figure>
+<img src="{static}/assets/posts/2019-10-05-3d-printed-bathymetric-charts-for-the-visually-impaired/firstLayer.jpg" alt="First layer printing." style="width: 85%; height: auto;" loading="lazy">
+<figcaption>First layer of test print, looking promising.</figcaption>
+</figure>
 
-{% include image.html name="baseLayers.jpg" caption="All base layers nearly completed, good quality so far." alt="Base layers done printing." width="85%" %}
+<figure>
+<img src="{static}/assets/posts/2019-10-05-3d-printed-bathymetric-charts-for-the-visually-impaired/baseLayers.jpg" alt="Base layers done printing." style="width: 85%; height: auto;" loading="lazy">
+<figcaption>All base layers nearly completed, good quality so far.</figcaption>
+</figure>
 
-{% include image.html name="midProgress.jpg" caption="About half-way through the print, which was mostly infill so far, only a few deep regions filled in." alt="Mid-way print progress." width="85%" %}
+<figure>
+<img src="{static}/assets/posts/2019-10-05-3d-printed-bathymetric-charts-for-the-visually-impaired/midProgress.jpg" alt="Mid-way print progress." style="width: 85%; height: auto;" loading="lazy">
+<figcaption>About half-way through the print, which was mostly infill so far, only a few deep regions filled in.</figcaption>
+</figure>
 
-{% include image.html name="finalProduct.jpg" caption="The final product, a 3x vertically exaggerated model of the lower east passsage of Narragansett Bay." alt="Final product." width="85%" %}
+*Image unavailable: The final product, a 3x vertically exaggerated model of the lower east passsage of Narragansett Bay.*
 
 ---
 Hopefully this post gave some information to those out there looking for ways to 3D print representations of digital elevation models for whatever purpose. For me, these types of models represent valuable teaching aids and provide a fantastic mechanism for assisting visually impaired people with understanding the world around them.

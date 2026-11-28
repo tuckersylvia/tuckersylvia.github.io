@@ -10,9 +10,12 @@ Description: Explanation of software for Octoprint server
 
 Nearly a year later, here is the second post in the 3d printer - Beaglebone - Octoprint saga.
 
-I hope to cover the software details here because most of the relevant hardware info is covered in [Part1]({% post_url 2017-02-22-beagleprint-part-1 %}).
+I hope to cover the software details here because most of the relevant hardware info is covered in [Part1]({filename}2017-02-22-beagleprint-part-1.md).
 
-{% include image.html name="beagle-box.JPG" caption="Beaglebone (in the altoids tin) with my switchable 4-port USB hub, serial cable, and the printer control box." alt="Beaglebone and printer control box" width="85%" %}
+<figure>
+<img src="{static}/assets/posts/2018-01-17-beagleprint-part-2/beagle-box.JPG" alt="Beaglebone and printer control box" style="width: 85%; height: auto;" loading="lazy">
+<figcaption>Beaglebone (in the altoids tin) with my switchable 4-port USB hub, serial cable, and the printer control box.</figcaption>
+</figure>
 
 ### Non Printer Hardware
 
@@ -56,7 +59,10 @@ Once you get a reasonable server up the Octoprint setup is easy. I followed [thi
 #### Webcam
 Same as [here](https://github.com/foosel/OctoPrint/wiki/Setup-on-a-Raspberry-Pi-running-Raspbian#webcam) following instructions for Jessie.
 
-{% include image.html name="webcam.JPG" caption="Close up of the build volume, plate, cooler, and webcam facing towrads us in the negative Y direction." alt="Close up of build plate and webcam" width="85%" %}
+<figure>
+<img src="{static}/assets/posts/2018-01-17-beagleprint-part-2/webcam.JPG" alt="Close up of build plate and webcam" style="width: 85%; height: auto;" loading="lazy">
+<figcaption>Close up of the build volume, plate, cooler, and webcam facing towrads us in the negative Y direction.</figcaption>
+</figure>
 
 #### Other plugins
 I added some useful plugins, there are a bunch of good ones available. Some I have added are: cost, curaengine, detailed progress, discovery, display progress, eeprom repetier editor, printer stats, filemanager, fullscreen webcam, printer stats, and terminal commands. Lots of great functionality for whatever you want or need.

@@ -45,7 +45,10 @@ My main issue turned out to be that the acceleration and jerk are tuned way too 
 After you burn through the included "10 m" (more like 10 ft) of filament you will inevitably have some work to do. This is where all that great community documentation comes in. I have found [this](http://3dprinterwiki.info/wiki/wanhao-duplicator-i3/) to be the best starting point for this printer. You will most certainly want to print up some parts to beef up the rigidity of the frame. I printed the [Z braces](https://www.thingiverse.com/thing:921948) in green ABS and black PLA.  
 
 #### Tools
-{% include image.html name="toolbox.JPG" caption="Cheap organizer from Harbor Freight with all my 3d printing tools and spare parts" alt="3d printing toolbox"  width="100%" %}
+<figure>
+<img src="{static}/assets/posts/2017-02-22-beagleprint-part-1/toolbox.JPG" alt="3d printing toolbox" style="width: 100%; height: auto;" loading="lazy">
+<figcaption>Cheap organizer from Harbor Freight with all my 3d printing tools and spare parts</figcaption>
+</figure>
 
 You will want some extra tools too, namely a small keychain level to check all your guide rods and frame alignment (and the table the printer is on... my table is horribly off kilter and I had to compensate with some cedar shingle wedges on the two front feet), Xacto knife, CA glue, zip ties, acetone, rubbing alcohol, and certainly some metric hex drivers to supplement those included. I have found that the knockoff BuildTak build surface is sticky enough for both PLA and ABS as long as you wipe it with isopropyl first to remove any grease or residue.
 
@@ -64,11 +67,14 @@ One of the first "mods" I did was reinforcing the Y axis idler pulley. To accomp
 #### Spool Holder
 Most of the pictures you see online have the spool holder mounted atop the X/Z Gantry. This is not the place to put it. If you have any wobble in the frame it will only be accentuated by putting a kilo of plastic way up there and moving the center of mass so high. Mount the spool holder on the control box and use something to guide it to the extruder smoothly (I obviously used more zip ties). Also print a new spool holder ([I used this one](http://www.thingiverse.com/thing:1889438)) when you get a chance if the stock one does not fit well, having a smooth rolling action helps make the extruder fight less and makes everything run smoother.
 
-{% include image.html name="printer-overview.JPG" caption="My current setup. You can see all the mods discussed above, as well as all the accessories." alt="3d printer overview" width="100%" %}
+<figure>
+<img src="{static}/assets/posts/2017-02-22-beagleprint-part-1/printer-overview.JPG" alt="3d printer overview" style="width: 100%; height: auto;" loading="lazy">
+<figcaption>My current setup. You can see all the mods discussed above, as well as all the accessories.</figcaption>
+</figure>
 
 ### It's The End
 I am fairly certain that was most of the hardware stuff I had to get out there. There will be some remarks on the placement and setup of the ARM server in the next post but most of that depends on personnal setup and goals. See y'all soon. Maybe?
 
-## Stay Tuned for [Part 2: Octoprint Configuration]({% post_url 2018-01-17-beagleprint-part-2 %})
+## Stay Tuned for [Part 2: Octoprint Configuration]({filename}2018-01-17-beagleprint-part-2.md)
 
 *these pages are (for now) in a constant state of adjustment while I get used to this platform, so if something seems different or rearranged, it probably is.*

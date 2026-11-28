@@ -8,7 +8,10 @@ Mathjax: false
 
 ### In the modern technological era dominated by big-data and the surveilance state, scientific measurements are still surprisingly sparse in space and time.
 
-{% include image.html name="imageyukonde.jpg" caption="Remote sensing and satellite observations are changing the landscape of modern science for the better." alt="Sentinel-2 image of Yukon River Delta" width="100%" %}
+<figure>
+<img src="{static}/assets/posts/2018-01-30-satellite-science-ftw/imageyukonde.jpg" alt="Sentinel-2 image of Yukon River Delta" style="width: 100%; height: auto;" loading="lazy">
+<figcaption>Remote sensing and satellite observations are changing the landscape of modern science for the better.</figcaption>
+</figure>
 
 ---
 

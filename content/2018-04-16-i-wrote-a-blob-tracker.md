@@ -8,7 +8,10 @@ Description: I wrote a simple blob tracker in Python using OpenCV
 
 ### Open source software helps students and researchers solve unique problems and construct purpose-built solutions.
 
-{% include image.html name="programming.png" caption="Lenna is a staple test image within the computational image processing community." alt="Lenna" width="85%" %}
+<figure>
+<img src="{static}/assets/posts/2018-04-16-i-wrote-a-blob-tracker/programming.png" alt="Lenna" style="width: 85%; height: auto;" loading="lazy">
+<figcaption>Lenna is a staple test image within the computational image processing community.</figcaption>
+</figure>
 
 ---
 
@@ -44,11 +47,14 @@ EXP_DIR # top level experiment folder
   - EXP_DIR-HSV-hist.png # HSV channel histograms for tuning mask values
 ```
 
-{% include image.html name="original.jpg" caption="Original experimental image before any processing." alt="Original, unprocessed image." width="85%" %}
+<figure>
+<img src="{static}/assets/posts/2018-04-16-i-wrote-a-blob-tracker/original.jpg" alt="Original, unprocessed image." style="width: 85%; height: auto;" loading="lazy">
+<figcaption>Original experimental image before any processing.</figcaption>
+</figure>
 
 ---
 
-- Step #1 - Remove lens distortion. This functionality is implemented in {% include assetLink.html name="batchLensCorrector.py" %} and {% include assetLink.html name="myUndistort.py" %}. These scripts to remove intrinsic lens distortion from camera images using the Lensfun database and EXIF data in batch. Borrowed and modified from [Python Lens Correction](https://github.com/wildintellect/lenscorrection). Distortion scripts depend on:
+- Step #1 - Remove lens distortion. This functionality is implemented in [batchLensCorrector.py]({static}/assets/posts/2018-04-16-i-wrote-a-blob-tracker/batchLensCorrector.py) and [myUndistort.py]({static}/assets/posts/2018-04-16-i-wrote-a-blob-tracker/myUndistort.py). These scripts to remove intrinsic lens distortion from camera images using the Lensfun database and EXIF data in batch. Borrowed and modified from [Python Lens Correction](https://github.com/wildintellect/lenscorrection). Distortion scripts depend on:
   * lensfunpy
   * cv2 (I used 3.1.0 and can't confirm these will work with any other version)
   * os
@@ -56,9 +62,12 @@ EXP_DIR # top level experiment folder
   * exiftool
   * timeit
 
-{% include image.html name="undistorted.jpg" caption="Image with lens distortion removed." alt="Undistorted image." width="85%" %}
+<figure>
+<img src="{static}/assets/posts/2018-04-16-i-wrote-a-blob-tracker/undistorted.jpg" alt="Undistorted image." style="width: 85%; height: auto;" loading="lazy">
+<figcaption>Image with lens distortion removed.</figcaption>
+</figure>
 
-- Step #2 - Crop original frame to a sensible ROI (region of interest) using {% include assetLink.html name="clickAndCrop.py" %} and {% include assetLink.html name="batchCrop.py" %}. These depend on:
+- Step #2 - Crop original frame to a sensible ROI (region of interest) using [clickAndCrop.py]({static}/assets/posts/2018-04-16-i-wrote-a-blob-tracker/clickAndCrop.py) and [batchCrop.py]({static}/assets/posts/2018-04-16-i-wrote-a-blob-tracker/batchCrop.py). These depend on:
   * argparse
   * cv2
   * json
@@ -66,9 +75,12 @@ EXP_DIR # top level experiment folder
   * time
   * multiprocessing
 
-{% include image.html name="cropped.jpg" caption="Undistorted image cropped down to ROI." alt="Cropped image." width="85%" %}
+<figure>
+<img src="{static}/assets/posts/2018-04-16-i-wrote-a-blob-tracker/cropped.jpg" alt="Cropped image." style="width: 85%; height: auto;" loading="lazy">
+<figcaption>Undistorted image cropped down to ROI.</figcaption>
+</figure>
 
-- Step #3 - Convert color spaces and threshold for quick and dirty segmentation of our blobs. {% include assetLink.html name="hsvHist.py" %} returns histograms of the hue, saturation, and value channels. From these we can isolate peaks or reasonable values for our mask. The thresholds on each channel (along with blur and disk-shaped morphological opening) are then tweaked and set with {% include assetLink.html name="hsvThreshInteract.py" %} which allows the user to interact with a simple slider-based GUI to produce an optimal mask for the given experiment, save the parameters, and pass them to {% include assetLink.html name="batchThreshold.py" %}. These thresholding scripts depend on:
+- Step #3 - Convert color spaces and threshold for quick and dirty segmentation of our blobs. [hsvHist.py]({static}/assets/posts/2018-04-16-i-wrote-a-blob-tracker/hsvHist.py) returns histograms of the hue, saturation, and value channels. From these we can isolate peaks or reasonable values for our mask. The thresholds on each channel (along with blur and disk-shaped morphological opening) are then tweaked and set with [hsvThreshInteract.py]({static}/assets/posts/2018-04-16-i-wrote-a-blob-tracker/hsvThreshInteract.py) which allows the user to interact with a simple slider-based GUI to produce an optimal mask for the given experiment, save the parameters, and pass them to [batchThreshold.py]({static}/assets/posts/2018-04-16-i-wrote-a-blob-tracker/batchThreshold.py). These thresholding scripts depend on:
   * cv2
   * numpy
   * matplotlib
@@ -79,11 +91,17 @@ EXP_DIR # top level experiment folder
   * time
   * multiprocessing
 
-{% include image.html name="hsvHist.png" caption="3-channel HSV histograms." alt="HSV histograms." width="85%" %}
+<figure>
+<img src="{static}/assets/posts/2018-04-16-i-wrote-a-blob-tracker/hsvHist.png" alt="HSV histograms." style="width: 85%; height: auto;" loading="lazy">
+<figcaption>3-channel HSV histograms.</figcaption>
+</figure>
 
-{% include image.html name="masked.jpg" caption="Image with mask applied." alt="Masked image." width="85%" %}
+<figure>
+<img src="{static}/assets/posts/2018-04-16-i-wrote-a-blob-tracker/masked.jpg" alt="Masked image." style="width: 85%; height: auto;" loading="lazy">
+<figcaption>Image with mask applied.</figcaption>
+</figure>
 
-- Finally, the masked images of the blobs are passed to {% include assetLink.html name="maskTrack.py" %} which utilizes [TrackPy](https://soft-matter.github.io/trackpy/v0.3.2/#) (which has its own suite of dependencies including PyFFTW and Numba) to match and track blobs through subsequent frames and create blob trajectories that are my ultimate goal. This one depends on:
+- Finally, the masked images of the blobs are passed to [maskTrack.py]({static}/assets/posts/2018-04-16-i-wrote-a-blob-tracker/maskTrack.py) which utilizes [TrackPy](https://soft-matter.github.io/trackpy/v0.3.2/#) (which has its own suite of dependencies including PyFFTW and Numba) to match and track blobs through subsequent frames and create blob trajectories that are my ultimate goal. This one depends on:
   * os
   * time
   * argparse
@@ -93,9 +111,12 @@ EXP_DIR # top level experiment folder
   * trackpy
   * pims
 
-{% include image.html name="tracks.png" caption="All tracked particle trajectories (left panel) and filtered / sufficiently long trajectories (right panel)." alt="Particle trajectories." width="85%" %}
+<figure>
+<img src="{static}/assets/posts/2018-04-16-i-wrote-a-blob-tracker/tracks.png" alt="Particle trajectories." style="width: 85%; height: auto;" loading="lazy">
+<figcaption>All tracked particle trajectories (left panel) and filtered / sufficiently long trajectories (right panel).</figcaption>
+</figure>
 
-- The script {% include assetLink.html name="processingDriver.py" %} glues it all together and creates a single interface to call each of the above in the correct order, allowing for a full experiment to be processed in a few short minutes. It depends on:
+- The script [processingDriver.py]({static}/assets/posts/2018-04-16-i-wrote-a-blob-tracker/processingDriver.py) glues it all together and creates a single interface to call each of the above in the correct order, allowing for a full experiment to be processed in a few short minutes. It depends on:
   - os
   - subprocess
 
