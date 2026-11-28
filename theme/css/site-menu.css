@@ -1,0 +1,15 @@
+/* Override Bootstrap's JavaScript-dependent collapse on narrow screens. */
+.site-menu-toggle[hidden] {
+  display: none;
+}
+
+@media (max-width: 979px) {
+  #site-navigation {
+    height: auto;
+    overflow: visible;
+  }
+
+  .site-menu-toggle[aria-expanded="false"]:not([hidden]) ~ #site-navigation {
+    display: none;
+  }
+}

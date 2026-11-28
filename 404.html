@@ -34,6 +34,8 @@
         <link href="https://tuckersylvia.com/theme/css/font-awesome.css" rel="stylesheet">
 
     <link href="https://tuckersylvia.com/theme/css/pygments.css" rel="stylesheet">
+    <link href="https://tuckersylvia.com/theme/css/site-menu.css" rel="stylesheet">
+    <script src="https://tuckersylvia.com/theme/js/site-menu.js" defer></script>
 
     <!-- Le HTML5 shim, for IE6-8 support of HTML5 elements -->
     <!--[if lt IE 9]>
@@ -50,13 +52,13 @@
     <div class="navbar navbar-fixed-top">
       <div class="navbar-inner">
         <div class="container-fluid">
-          <a class="btn btn-navbar" data-toggle="collapse" data-target=".nav-collapse">
-            <span class="icon-bar"></span>
-            <span class="icon-bar"></span>
-            <span class="icon-bar"></span>
-          </a>
+          <button type="button" class="btn btn-navbar site-menu-toggle" aria-label="Navigation menu" aria-controls="site-navigation" aria-expanded="false" hidden>
+            <span class="icon-bar" aria-hidden="true"></span>
+            <span class="icon-bar" aria-hidden="true"></span>
+            <span class="icon-bar" aria-hidden="true"></span>
+          </button>
           <a class="brand" href="https://tuckersylvia.com/index.html">Proceptive Insights </a>
-          <div class="nav-collapse">
+          <nav id="site-navigation" class="nav-collapse" aria-label="Main navigation">
             <ul class="nav">
                   <li><a href="/">Home</a></li>
                   <li><a href="/blog/">Blog</a></li>
@@ -66,7 +68,7 @@
                   <li><a href="/cv/">CV</a></li>
             </ul>
             <!--<p class="navbar-text pull-right">Logged in as <a href="#">username</a></p>-->
-          </div><!--/.nav-collapse -->
+          </nav>
         </div>
       </div>
     </div>
@@ -248,9 +250,5 @@
 
 
 
-    <!-- Le javascript -->
-    <!-- Placed at the end of the document so the pages load faster -->
-    <script src="https://tuckersylvia.com/theme/js/jquery-1.7.2.min.js"></script>
-    <script src="https://tuckersylvia.com/theme/js/bootstrap.min.js"></script>
   </body>
 </html>
